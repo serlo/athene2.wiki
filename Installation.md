@@ -1,3 +1,5 @@
+Explains the steps required to setup the development environment. After this, continue with the [[Development workflow]].
+
 ## UNIX
 
 ### Requirements
