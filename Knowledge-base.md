@@ -1,4 +1,4 @@
-* [ZF2 Cheatsheet](http://zf2cheatsheet.com/
+* [ZF2 Cheatsheet](http://zf2cheatsheet.com)
 * [Programmer's Reference Guide of Zend Framework 2](http://framework.zend.com/manual/2.3/en/index.html)
 * [Doctrine 2 ORM’s documentation](http://docs.doctrine-project.org/en/latest/)
 * [Doctrine ZF2 Module Documentation](https://github.com/doctrine/DoctrineORMModule/tree/master/docs)
