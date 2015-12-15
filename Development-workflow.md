@@ -4,7 +4,11 @@ vagrant up
 ```
 **Note**. Vagrant may ask for your password so that it can update the `/etc/hosts` file.
 
-Afterwards, you can find the development server under http://de.serlo.local or http://en.serlo.local respectively. All changes you make will be automatically synchronized to the virtual machine's file system. Do `vagrant ssh` to open a SSH session on the virtual machine.
+Afterwards, you can find the development server under http://de.serlo.local or http://en.serlo.local respectively.
+
+**Note**. If this doesn't work, try http://de.serlo.local:4567 resp. http://en.serlo.local:4567 instead.
+
+All changes you make will be automatically synchronized to the virtual machine's file system. Do `vagrant ssh` to open a SSH session on the virtual machine.
 
 When you're done with your session, stop the virtual machine.
 ```
