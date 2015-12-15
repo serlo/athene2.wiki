@@ -15,6 +15,7 @@ vagrant halt
 ## Common tasks
 
 * [[Editor development workflow]]
+* [[Sharing your local environment]]
 * TODO: Introduction to Front End Development (CSS-, JavaScript-related stuff)
 * TODO: Introduction to Back End Development (PHP-related stuff)
 
