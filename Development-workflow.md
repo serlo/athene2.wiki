@@ -28,7 +28,7 @@ vagrant halt
 Using build class and template maps may accelerate the application.
 ```
 vagrant ssh
-sh bin/build.sh
+sh bin/vagrant/build.sh
 ```
 
 ### Updating the user interface
@@ -36,7 +36,7 @@ sh bin/build.sh
 For issues with **Exceptions caused by Assetic** or to update the frontend dependencies:
 ```
 vagrant ssh
-sh bin/clean-build.sh
+sh bin/vagrant/clean-build.sh
 ```
 
 ### Updating or resetting the database
@@ -45,7 +45,7 @@ When the database out of date, or to reset the database,
 
 ```
 vagrant ssh
-sh bin/update-mysql.sh
+sh bin/vagrant/update-mysql.sh
 ```
 
 ### Updating composer dependencies
