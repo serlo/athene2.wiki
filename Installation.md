@@ -56,7 +56,8 @@ cd athene2
 * Copy the configuration files
 ```
 copy src\config\autoload\local.php.dist src\config\autoload\local.php
-copy src\config\autoload\develop.local.php.dist src\config\autoload\develop.local.php copy src\public\htaccess.dist src\public\.htaccess
+copy src\config\autoload\develop.local.php.dist src\config\autoload\develop.local.php
+copy src\public\htaccess.dist src\public\.htaccess
 ```
 * Install required Vagrant plugins
 ```
