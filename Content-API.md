@@ -10,4 +10,15 @@ You can use an `<iframe>` to include Serlo content in your own application. We p
 * `fullWidth` removes horizontal padding for the content section and its maximum width, e.g. https://de.serlo.org/27801?fullWidth
 * `contentOnly` is a shorthand for our recommended options. It hides all distracting elements except the breadcrumbs navigation, e.g. https://de.serlo.org/27801?contentOnly
 
+`contentOnly` is the recommended way to include content, e.g.
+```.html
+<iframe src="https://de.serlo.org/27801?contentOnly"></iframe>
+```
+If this doesn't fit your use case, you can combine any of the above options, e.g.
+```.html
+<!-- Hide only topbar and footer -->
+<iframe src="https://de.serlo.org/27801?hideTopbar&amp;hideFooter"></iframe>
+```
+If that still doesn't fit your use case or you run into any issues, feel free to [create an issue](https://github.com/serlo-org/athene2/issues/new).
+
 [[content-api-sections.png]]
