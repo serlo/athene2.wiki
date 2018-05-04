@@ -10,3 +10,4 @@ You can use an `<iframe>` to include Serlo content in your own application. We p
 * `fullWidth` removes horizontal padding for the content section and its maximum width, e.g. https://de.serlo.org/27801?fullWidth
 * `contentOnly` is a shorthand for our recommended options. It hides all distracting elements except the breadcrumbs navigation, e.g. https://de.serlo.org/27801?contentOnly
 
+[[content-api-sections.png]]
