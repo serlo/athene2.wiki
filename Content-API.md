@@ -1,6 +1,6 @@
 # Recommended Option
 
-Include serlo.org content in your own applicationYou by using `<iframe>` like
+Include serlo.org content in your own application via `<iframe>` like
 
 ```.html
 <iframe src="https://de.serlo.org/1553?contentOnly"></iframe>
