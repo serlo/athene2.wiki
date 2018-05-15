@@ -1,10 +1,10 @@
 # Recommended Option
-You can use an `<iframe>` like
+
+Include serlo.org content in your own applicationYou by using `<iframe>` like
 
 ```.html
 <iframe src="https://de.serlo.org/1553?contentOnly"></iframe>
 ```
-to include serlo.org content in your own application. 
 
 `contentOnly` is our recommended options. It hides all elements except the content, breadcrumbs navigation and search, e.g. https://de.serlo.org/1553?contentOnly
 
