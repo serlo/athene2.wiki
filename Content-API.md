@@ -9,7 +9,7 @@ Include serlo.org content in your own application via `<iframe>` like
 `contentOnly` is our recommended options. It hides all elements except the content, breadcrumbs navigation and search, e.g. https://de.serlo.org/1553?contentOnly
 
 # Terms of Use
-Please contact us before using the API: en@serlo.org
+The API is free. Please contact us before using the API beyond prototyping: en@serlo.org
 
 # Further Customization
 For further customization of the output we provide a couple of query strings which you can combine according to your needs like
