@@ -1,3 +1,6 @@
+We offer an API for all learning content on serlo.org.  
+(There is a separate [API for the metadata of the content](https://github.com/serlo-org/athene2/wiki/Content-Metadata-API).)
+
 # Recommended Option
 
 Include serlo.org content in your own application via `<iframe>` like
