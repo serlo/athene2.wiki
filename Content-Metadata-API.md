@@ -18,7 +18,7 @@ We offer an export of metadata for all learning content on serlo.org.
 
 ## Quality assurance
 `revisionCount` and `authorCount` can be used as indicators for the quality of our content. 
-By using e.g. `revisionCount`:5+ and `authorCount`:3+, new articles and articles with few authors involved can be filtered out.
+By using e.g. `revisionCount`:5+ and `authorCount`:2+, new articles and articles with few authors involved can be filtered out.
 
 # Courses
 https://de.serlo.org/entity/api/json/export/course
