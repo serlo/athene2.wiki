@@ -29,6 +29,10 @@ To run a **specific testsuite**, for example "Blog" (see phpunit.xml):
 yarn unit --testsuite "Blog"
 ```
 
+If you want to run unit tests **via your IDE**, for example PHPStorm, please make sure that you indicate the phpunit.xml file correctly. 
+
+In PHPStorm: "Edit configurations..." -> "Use alternativ configuration file"
+
 ### Implementing unit tests
 
 There are a few base classes to ease testing manager- and entityclasses.
@@ -48,7 +52,9 @@ src/module/Blog/test/BlogTest/Entity/PostTest.php
 
 ## e2e tests
 
-TODO
+```
+yarn e2e
+```
 
 
 
