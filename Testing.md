@@ -52,9 +52,35 @@ src/module/Blog/test/BlogTest/Entity/PostTest.php
 
 ## e2e tests
 
+EndToEnd testing is done with https://www.cypress.io/ and is integrated into athene2 via yarn.
+
+### Running e2e tests
+
+To start cypress locally use:
+
 ```
 yarn e2e
 ```
+
+**TODO:** document CI/Staging/Environments, when configured
+
+### Implementing e2e tests
+
+You can find athene2 cypress test files in the following folder:
+```
+/cypress/integration
+```
+
+How to write your first test:
+https://docs.cypress.io/guides/getting-started/writing-your-first-test.html
+
+Please follow the cypress best practises:
+https://docs.cypress.io/guides/references/best-practices.html#article
+
+
+
+
+
 
 
 
