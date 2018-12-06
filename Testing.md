@@ -31,7 +31,7 @@ yarn unit --testsuite "Blog"
 
 If you want to run unit tests **via your IDE**, for example PHPStorm, please make sure that you indicate the phpunit.xml file correctly. 
 
-In PHPStorm: "Edit configurations..." -> "Use alternativ configuration file"
+In PHPStorm: "Edit configurations..." -> "Use alternative configuration file"
 
 ### Implementing unit tests
 
