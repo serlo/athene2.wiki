@@ -1,7 +1,7 @@
 We offer an API for all learning content on serlo.org.  
 (There is a separate [API for the metadata of the content](https://github.com/serlo-org/athene2/wiki/Content-Metadata-API).)
 
-# Recommended Option
+## Recommended Option
 
 Include serlo.org content in your own application via `<iframe>` like
 
@@ -11,10 +11,10 @@ Include serlo.org content in your own application via `<iframe>` like
 
 `contentOnly` is our recommended options. It hides all elements except the content, breadcrumbs navigation and search, e.g. https://de.serlo.org/1553?contentOnly
 
-# Terms of Use
+## Terms of Use
 The API is free. Please contact us before using the API beyond prototyping: en@serlo.org
 
-# Further Customization
+## Further Customization
 For further customization of the output we provide a couple of query strings which you can combine according to your needs like
 
 ```.html
@@ -34,6 +34,29 @@ For further customization of the output we provide a couple of query strings whi
 
 [[content-api-sections.png]]
 
-# Any Problems or Suggestions?
+## Content height
+
+We inform the parent window about the actual dimensions of our content via `window.postMessage` (initially and after any resize event). You can use that to give the iframe the correct height to avoid scroll bars:
+```.js
+window.addEventListener('message', e => {
+  const { data } = e
+
+  // Context is always `serlo`
+  if (data.context !== 'serlo') {
+    return
+  }
+
+  // Content width in px
+  console.log(data.contentWidth)
+  // Content height in px
+  console.log(data.contentHeight)
+
+  // Get the iframe somehow. You can also check `e.origin`
+  const iframe = document.getElementsByTagName('iframe')[0]
+  iframe.style.height = `${data.contentHeight}px`
+})
+```
+
+## Any Problems or Suggestions?
 If that still doesn't fit your use case or you run into any issues, feel free to [create an issue](https://github.com/serlo-org/athene2/issues/new).
 
